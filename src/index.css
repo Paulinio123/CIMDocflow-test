@@ -1,0 +1,485 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 220 14% 96%;
+    --foreground: 220 14% 10%;
+
+    --card: 220 14% 99%;
+    --card-foreground: 220 14% 10%;
+
+    --popover: 220 14% 99%;
+    --popover-foreground: 220 14% 10%;
+
+    --primary: 220 70% 50%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 14% 92%;
+    --secondary-foreground: 220 14% 30%;
+
+    --muted: 220 14% 92%;
+    --muted-foreground: 220 10% 45%;
+
+    --accent: 220 70% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 14% 86%;
+    --input: 220 14% 86%;
+    --ring: 220 70% 50%;
+
+    --radius: 0.75rem;
+
+    /* Department colors - unified slate palette */
+    --dept-1: 220 70% 95%;
+    --dept-1-foreground: 220 70% 35%;
+    --dept-1-border: 220 70% 85%;
+    
+    --dept-2: 220 70% 95%;
+    --dept-2-foreground: 220 70% 35%;
+    --dept-2-border: 220 70% 85%;
+    
+    --dept-3: 220 70% 95%;
+    --dept-3-foreground: 220 70% 35%;
+    --dept-3-border: 220 70% 85%;
+    
+    --dept-4: 220 70% 95%;
+    --dept-4-foreground: 220 70% 35%;
+    --dept-4-border: 220 70% 85%;
+    
+    --dept-5: 220 70% 95%;
+    --dept-5-foreground: 220 70% 35%;
+    --dept-5-border: 220 70% 85%;
+    
+    --dept-6: 220 70% 95%;
+    --dept-6-foreground: 220 70% 35%;
+    --dept-6-border: 220 70% 85%;
+
+    /* Quick action colors - subtle unique colors for each icon */
+    --action-upload: 220 14% 94%;
+    --action-upload-foreground: 220 14% 20%;
+    --action-upload-icon: 220 65% 55%;
+    
+    --action-workflow: 220 14% 94%;
+    --action-workflow-foreground: 220 14% 20%;
+    --action-workflow-icon: 160 50% 45%;
+    
+    --action-admin: 220 14% 94%;
+    --action-admin-foreground: 220 14% 20%;
+    --action-admin-icon: 260 50% 55%;
+    
+    --action-analytics: 220 14% 94%;
+    --action-analytics-foreground: 220 14% 20%;
+    --action-analytics-icon: 30 70% 50%;
+    
+    /* Additional icon colors */
+    --action-users-icon: 340 55% 55%;
+    --action-settings-icon: 200 60% 50%;
+    --action-companies-icon: 280 50% 50%;
+
+    /* Dashboard gradients - subtle slate */
+    --gradient-primary: linear-gradient(135deg, hsl(220 70% 50%), hsl(220 70% 60%));
+    --gradient-secondary: linear-gradient(135deg, hsl(220 14% 96%), hsl(220 14% 94%));
+    --gradient-background: linear-gradient(180deg, hsl(220 14% 96%), hsl(220 14% 94%));
+    
+    /* Shadow styles */
+    --shadow-sm: 0 1px 2px 0 hsl(220 14% 10% / 0.03);
+    --shadow-md: 0 4px 6px -1px hsl(220 14% 10% / 0.05), 0 2px 4px -2px hsl(220 14% 10% / 0.04);
+    --shadow-lg: 0 10px 15px -3px hsl(220 14% 10% / 0.06), 0 4px 6px -4px hsl(220 14% 10% / 0.04);
+    --shadow-xl: 0 20px 25px -5px hsl(220 14% 10% / 0.07), 0 8px 10px -6px hsl(220 14% 10% / 0.05);
+
+    --sidebar-background: 220 14% 98%;
+    --sidebar-foreground: 220 14% 25%;
+    --sidebar-primary: 220 70% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 220 14% 94%;
+    --sidebar-accent-foreground: 220 14% 20%;
+    --sidebar-border: 220 14% 88%;
+    --sidebar-ring: 220 70% 50%;
+  }
+
+  .dark {
+    --background: 222 47% 6%;
+    --foreground: 210 40% 96%;
+
+    --card: 222 47% 8%;
+    --card-foreground: 210 40% 96%;
+
+    --popover: 222 47% 8%;
+    --popover-foreground: 210 40% 96%;
+
+    --primary: 217 91% 60%;
+    --primary-foreground: 222 47% 6%;
+
+    --secondary: 217 33% 17%;
+    --secondary-foreground: 210 40% 90%;
+
+    --muted: 217 33% 17%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 217 33% 20%;
+    --accent-foreground: 210 40% 96%;
+
+    --destructive: 0 63% 45%;
+    --destructive-foreground: 210 40% 96%;
+
+    --border: 217 33% 20%;
+    --input: 217 33% 20%;
+    --ring: 217 91% 60%;
+
+    /* Department colors for dark mode */
+    --dept-1: 217 91% 10%;
+    --dept-1-foreground: 217 91% 80%;
+    --dept-1-border: 217 91% 20%;
+    
+    --dept-2: 142 76% 10%;
+    --dept-2-foreground: 142 76% 80%;
+    --dept-2-border: 142 76% 20%;
+    
+    --dept-3: 262 83% 10%;
+    --dept-3-foreground: 262 83% 80%;
+    --dept-3-border: 262 83% 20%;
+    
+    --dept-4: 31 81% 10%;
+    --dept-4-foreground: 31 81% 80%;
+    --dept-4-border: 31 81% 20%;
+    
+    --dept-5: 346 77% 10%;
+    --dept-5-foreground: 346 77% 80%;
+    --dept-5-border: 346 77% 20%;
+    
+    --dept-6: 186 100% 10%;
+    --dept-6-foreground: 186 100% 80%;
+    --dept-6-border: 186 100% 20%;
+
+    /* Quick action colors for dark mode */
+    --action-upload: 217 91% 15%;
+    --action-upload-foreground: 217 91% 80%;
+    --action-upload-icon: 217 91% 60%;
+    
+    --action-workflow: 142 76% 15%;
+    --action-workflow-foreground: 142 76% 80%;
+    --action-workflow-icon: 142 76% 50%;
+    
+    --action-admin: 262 83% 15%;
+    --action-admin-foreground: 262 83% 80%;
+    --action-admin-icon: 262 83% 60%;
+    
+    --action-analytics: 31 81% 15%;
+    --action-analytics-foreground: 31 81% 80%;
+    --action-analytics-icon: 31 81% 60%;
+
+    /* Dashboard gradients for dark mode */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(217 91% 50%));
+    --gradient-secondary: linear-gradient(135deg, hsl(215 27.9% 16.9%), hsl(215 27.9% 20%));
+    --gradient-background: linear-gradient(135deg, hsl(224 71% 4%), hsl(217 91% 8%));
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  /* Smooth theme transitions */
+  html {
+    transition: color-scheme 0.3s ease;
+  }
+  
+  body {
+    @apply bg-background text-foreground;
+    background: var(--gradient-background);
+    transition: background 0.4s ease, color 0.3s ease;
+  }
+
+  /* Global color transition for theme switching */
+  *,
+  *::before,
+  *::after {
+    transition-property: background-color, border-color, color, fill, stroke, box-shadow;
+    transition-timing-function: ease;
+    transition-duration: 0.2s;
+  }
+
+  /* Exclude animations and transforms from global transition */
+  [class*="animate-"],
+  [class*="transition-"] {
+    transition-property: all;
+  }
+}
+
+@layer components {
+  .dept-card-1 {
+    @apply bg-[hsl(var(--dept-1))] text-[hsl(var(--dept-1-foreground))] border-[hsl(var(--dept-1-border))];
+  }
+  
+  .dept-card-2 {
+    @apply bg-[hsl(var(--dept-2))] text-[hsl(var(--dept-2-foreground))] border-[hsl(var(--dept-2-border))];
+  }
+  
+  .dept-card-3 {
+    @apply bg-[hsl(var(--dept-3))] text-[hsl(var(--dept-3-foreground))] border-[hsl(var(--dept-3-border))];
+  }
+  
+  .dept-card-4 {
+    @apply bg-[hsl(var(--dept-4))] text-[hsl(var(--dept-4-foreground))] border-[hsl(var(--dept-4-border))];
+  }
+  
+  .dept-card-5 {
+    @apply bg-[hsl(var(--dept-5))] text-[hsl(var(--dept-5-foreground))] border-[hsl(var(--dept-5-border))];
+  }
+  
+  .dept-card-6 {
+    @apply bg-[hsl(var(--dept-6))] text-[hsl(var(--dept-6-foreground))] border-[hsl(var(--dept-6-border))];
+  }
+
+  .dashboard-card {
+    @apply bg-card border border-border shadow-sm;
+    @apply hover:shadow-md hover:-translate-y-0.5 hover:border-primary/20;
+    @apply transition-all duration-200 ease-out;
+    @apply dark:bg-card/60 dark:border-border/30 dark:hover:border-primary/30;
+  }
+
+  .stat-card {
+    @apply bg-card border border-border shadow-sm;
+    @apply hover:shadow-md hover:-translate-y-0.5 hover:border-primary/25;
+    @apply transition-all duration-200 ease-out;
+    @apply dark:from-card/40 dark:to-card/20 dark:border-border/20 dark:hover:border-primary/40;
+  }
+
+  .stat-card:active {
+    @apply scale-[0.99] transition-transform duration-100;
+  }
+
+  .workflow-card {
+    @apply bg-card border border-border shadow-sm;
+    @apply hover:shadow-md hover:-translate-y-0.5;
+    @apply transition-all duration-200 ease-out;
+    @apply dark:bg-card/50 dark:border-border/20;
+  }
+
+  .action-card-upload {
+    @apply bg-[hsl(var(--action-upload))] text-[hsl(var(--action-upload-foreground))] border-[hsl(var(--action-upload))];
+    @apply cursor-pointer hover:shadow-lg hover:-translate-y-1 hover:scale-[1.02];
+    @apply active:scale-[0.98] transition-all duration-300 ease-out;
+  }
+  
+  .action-card-workflow {
+    @apply bg-[hsl(var(--action-workflow))] text-[hsl(var(--action-workflow-foreground))] border-[hsl(var(--action-workflow))];
+    @apply cursor-pointer hover:shadow-lg hover:-translate-y-1 hover:scale-[1.02];
+    @apply active:scale-[0.98] transition-all duration-300 ease-out;
+  }
+  
+  .action-card-admin {
+    @apply bg-[hsl(var(--action-admin))] text-[hsl(var(--action-admin-foreground))] border-[hsl(var(--action-admin))];
+    @apply cursor-pointer hover:shadow-lg hover:-translate-y-1 hover:scale-[1.02];
+    @apply active:scale-[0.98] transition-all duration-300 ease-out;
+  }
+  
+  .action-card-analytics {
+    @apply bg-[hsl(var(--action-analytics))] text-[hsl(var(--action-analytics-foreground))] border-[hsl(var(--action-analytics))];
+    @apply cursor-pointer hover:shadow-lg hover:-translate-y-1 hover:scale-[1.02];
+    @apply active:scale-[0.98] transition-all duration-300 ease-out;
+  }
+
+  /* Animation utility classes */
+  .animate-stagger > * {
+    opacity: 0;
+    animation: fade-in-up 0.4s ease-out forwards;
+  }
+  
+  .animate-stagger > *:nth-child(1) { animation-delay: 0ms; }
+  .animate-stagger > *:nth-child(2) { animation-delay: 50ms; }
+  .animate-stagger > *:nth-child(3) { animation-delay: 100ms; }
+  .animate-stagger > *:nth-child(4) { animation-delay: 150ms; }
+  .animate-stagger > *:nth-child(5) { animation-delay: 200ms; }
+  .animate-stagger > *:nth-child(6) { animation-delay: 250ms; }
+
+  @keyframes fade-in-up {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  /* Hover glow effect for interactive elements */
+  .hover-glow {
+    @apply relative overflow-hidden;
+  }
+  
+  .hover-glow::after {
+    content: '';
+    @apply absolute inset-0 opacity-0 transition-opacity duration-300;
+    background: radial-gradient(circle at center, hsl(var(--primary) / 0.15) 0%, transparent 70%);
+  }
+  
+  .hover-glow:hover::after {
+    @apply opacity-100;
+  }
+
+  /* Success pulse animation */
+  .success-pulse {
+    animation: success-pulse 0.6s ease-out;
+  }
+
+  @keyframes success-pulse {
+    0% { box-shadow: 0 0 0 0 hsl(142 76% 50% / 0.4); }
+    70% { box-shadow: 0 0 0 10px hsl(142 76% 50% / 0); }
+    100% { box-shadow: 0 0 0 0 hsl(142 76% 50% / 0); }
+  }
+
+  /* Pending task indicator */
+  .pending-indicator {
+    @apply relative;
+  }
+  
+  .pending-indicator::before {
+    content: '';
+    @apply absolute -top-1 -right-1 w-3 h-3 bg-orange-500 rounded-full;
+    animation: pulse-soft 2s ease-in-out infinite;
+  }
+
+  @keyframes pulse-soft {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.6; transform: scale(0.9); }
+  }
+
+  /* PDF Export - Hide screenshots in leaflet format */
+  .pdf-leaflet-format .screenshot-container {
+    @apply hidden;
+  }
+
+  /* Function Guide Specific Styling */
+  .function-guide-section {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .function-screenshot-large {
+    max-width: 100%;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+  }
+
+  /* Print optimizations for function guide */
+  @media print {
+    * {
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+      color-adjust: exact !important;
+    }
+
+    .page-break-after {
+      page-break-after: always;
+    }
+    
+    .page-break-before {
+      page-break-before: always;
+    }
+    
+    .function-guide-section {
+      page-break-after: always;
+    }
+
+    /* Force background colors and borders */
+    .bg-blue-50,
+    .dark\:bg-blue-950\/30 {
+      background-color: #eff6ff !important;
+      border: 1px solid #dbeafe !important;
+    }
+
+    .bg-green-50,
+    .dark\:bg-green-950\/30 {
+      background-color: #f0fdf4 !important;
+      border: 1px solid #bbf7d0 !important;
+    }
+
+    .bg-muted\/50 {
+      background-color: #f1f5f9 !important;
+    }
+
+    .bg-primary {
+      background-color: hsl(217 91% 60%) !important;
+    }
+
+    .text-primary-foreground {
+      color: white !important;
+    }
+
+    .bg-primary\/5 {
+      background-color: hsl(217 91% 95%) !important;
+    }
+
+    /* Ensure images display */
+    img {
+      max-width: 100% !important;
+      height: auto !important;
+      display: block !important;
+      page-break-inside: avoid !important;
+    }
+
+    .screenshot-container {
+      page-break-inside: avoid !important;
+      margin: 1rem 0 !important;
+    }
+
+    /* Preserve card styling */
+    .border {
+      border: 1px solid #e2e8f0 !important;
+    }
+
+    .rounded-lg {
+      border-radius: 0.5rem !important;
+    }
+
+    /* Preserve spacing */
+    .space-y-6 > * + * {
+      margin-top: 1.5rem !important;
+    }
+
+    .space-y-4 > * + * {
+      margin-top: 1rem !important;
+    }
+
+    .space-y-3 > * + * {
+      margin-top: 0.75rem !important;
+    }
+
+    .space-y-2 > * + * {
+      margin-top: 0.5rem !important;
+    }
+
+    /* Preserve padding */
+    .p-4 {
+      padding: 1rem !important;
+    }
+
+    .p-3 {
+      padding: 0.75rem !important;
+    }
+
+    .pt-6 {
+      padding-top: 1.5rem !important;
+    }
+  }
+}

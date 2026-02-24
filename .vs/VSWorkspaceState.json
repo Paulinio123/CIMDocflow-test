@@ -1,0 +1,14 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\backend\\DocumentWorkflowAPI",
+    "\\src",
+    "\\src\\services",
+    "\\supabase",
+    "\\supabase\\functions",
+    "\\supabase\\functions\\admin-user-management",
+    "\\supabase\\functions\\start-workflow"
+  ],
+  "SelectedNode": "\\src\\services\\workflows.ts",
+  "PreviewInSolutionExplorer": false
+}

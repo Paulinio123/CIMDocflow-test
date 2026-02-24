@@ -1,0 +1,79 @@
+project_id = "zlfrslthrfhvmuletyil"
+
+[api]
+enabled = true
+port = 54321
+# Listen on all network interfaces instead of just localhost
+host = "0.0.0.0"
+# Allow CORS from your frontend
+extra_search_path = ["public"]
+max_rows = 1000
+
+[auth]
+# Set the site URL to your server IP
+site_url = "http://192.168.1.102:82"
+# Add both localhost and IP as allowed redirect URLs
+additional_redirect_urls = ["http://localhost:82", "http://192.168.1.102:82"]
+# External URL that clients will use to connect
+external_url = "http://192.168.1.102:54321"
+enable_signup = true
+
+[functions.send-office365-email]
+verify_jwt = false
+
+[functions.save-office365-credentials]
+verify_jwt = true
+
+[functions.auto-import-documents]
+verify_jwt = false
+
+[functions.export-completed-documents]
+verify_jwt = false
+
+[functions.insert-to-sql-server]
+verify_jwt = false
+
+[functions.test-sql-connection]
+verify_jwt = true
+
+[functions.cleanup-workflows]
+verify_jwt = false
+
+[functions.route-stuck-workflows]
+verify_jwt = true
+
+[functions.create-old-document]
+verify_jwt = false
+
+[functions.send-invitation]
+verify_jwt = true
+
+[functions.document-import]
+verify_jwt = false
+
+[functions.reset-tasks]
+verify_jwt = false
+
+[functions.mark-export-processed]
+verify_jwt = false
+
+[functions.create-bulk-users]
+verify_jwt = false
+
+[functions.delete-company-users]
+verify_jwt = false
+
+[functions.update-user-email]
+verify_jwt = false
+
+[functions.reset-company-passwords]
+verify_jwt = false
+
+[functions.check-email-replies]
+verify_jwt = false
+
+[functions.get-email-folders]
+verify_jwt = true
+
+[functions.cleanup-old-data]
+verify_jwt = false

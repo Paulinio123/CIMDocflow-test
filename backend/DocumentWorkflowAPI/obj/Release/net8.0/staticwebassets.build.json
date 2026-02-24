@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "JzybLea7RzH4osvUx7obPUxgAS+IUXOATqKj85Ka68U=",
+  "Source": "DocumentWorkflowAPI",
+  "BasePath": "_content/DocumentWorkflowAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

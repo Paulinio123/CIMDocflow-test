@@ -1,0 +1,2 @@
+INSERT INTO user_departments (user_id, department_id, company_id, role) VALUES
+('55b0fe0c-146a-4bea-97bc-f1a68e0c67cf', 'e262f83f-a326-4f3c-af87-86927451a667', '6c5e78fc-9027-4b34-aa2f-e470409fc26a', 'member');
